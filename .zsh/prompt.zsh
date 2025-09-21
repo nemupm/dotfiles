@@ -1,8 +1,10 @@
 if [[ $TERM_PROGRAM != "WarpTerminal" ]]; then
 
 # prompt
-zinit ice svn silent
-zinit snippet PZT::modules/prompt
+zinit ice as"program" from"gh-r"
+zinit light-mode for \
+    sorin-ionescu/prezto
+zinit snippet PZT::modules/prompt/init.zsh
 # theme
 setopt promptsubst
 zinit snippet OMZT::gnzh
